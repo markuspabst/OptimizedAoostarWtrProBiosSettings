@@ -1,9 +1,12 @@
+#Bios Seettings for Aoostar WTR Pro with AMD 5825u CPU running docker container and home assistant
+#Important docker containers are Jellyfin, Immich, Nextcloud, Pihole, and Home Assistant
+
 Advanced
 ├── Trusted Computing
 │   └── TPM 2.0 Device Found
 │       ├── Firmware Version: 3.92
 │       ├── Vendor: AMD
-│       ├── Security Device Support ...................... [Disabled]
+│       ├── Security Device Support ...................... [Enabled]
 │       └── Disable Block Sid ............................ [Disabled]
 │
 ├── Power Configuration
@@ -17,22 +20,22 @@ Advanced
 │
 ├── Hardware Monitor
 │   ├── CPU Fan .......................................... [Enabled]
-│   │   ├── Fan Off (0x68) ............................... 35
-│   │   ├── Fan Start (0x69) ............................. 45
+│   │   ├── Fan Off (0x68) ............................... 40
+│   │   ├── Fan Start (0x69) ............................. 50
 │   │   ├── Full Speed (0x6A) ............................ 80
 │   │   ├── Start PWM (0x6B) ............................. 15
 │   │   ├── Automatic Mode Control (0x6C) ................ 2
 │   │   └── Delta Temperature (0x6D) ..................... 5
 │   ├── System Fan ....................................... [Enabled]
-│   │   ├── Fan Off (0x70) ............................... 30
-│   │   ├── Fan Start (0x71) ............................. 40
+│   │   ├── Fan Off (0x70) ............................... 35
+│   │   ├── Fan Start (0x71) ............................. 45
 │   │   ├── Full Speed (0x72) ............................ 80
 │   │   ├── Start PWM (0x73) ............................. 15
 │   │   ├── Automatic Mode Control (0x74) ................ 4
 │   │   └── Delta Temperature (0x75) ..................... 5
 │   └── System Fan2 ...................................... [Enabled]
-│       ├── Fan Off (0x78) ............................... 30
-│       ├── Fan Start (0x79) ............................. 40
+│       ├── Fan Off (0x78) ............................... 35
+│       ├── Fan Start (0x79) ............................. 45
 │       ├── Full Speed (0x7A) ............................ 70
 │       ├── Start PWM (0x7B) ............................. 15
 │       ├── Automatic Mode Control (0x7C) ................ 2
@@ -41,7 +44,7 @@ Advanced
 ├── CPU Configuration
 │   ├── CPU Module Version ............................... CezanneCpu 06
 │   ├── PSS Support ...................................... [Enabled]
-│   ├── PPC Adjustment ................................... [PState 2]
+│   ├── PPC Adjustment ................................... [PState 1]
 │   ├── NX Mode .......................................... [Enabled]
 │   ├── SVM Mode ......................................... [Enabled]
 │   └── Node 0 Information ............................... ►
@@ -55,7 +58,7 @@ Advanced
 │   │   ├── PERR# Generation ............................. [Disabled]
 │   │   ├── SERR# Generation ............................. [Disabled]
 │   │   ├── Above 4G Decoding ............................ [Enabled]
-│   │   ├── Re-Size BAR Support .......................... [Disabled]
+│   │   ├── Re-Size BAR Support .......................... [Auto]
 │   │   ├── SR-IOV Support ............................... [Enabled]
 │   │   └── BME DMA Mitigation ........................... [Disabled]
 │   └── PCI Express Settings
@@ -126,7 +129,7 @@ Advanced
 │   │   │   └── Core Watchdog Timer Enable ............... [Auto]
 │   │   ├── RedirectForReturnDis ......................... [Auto]
 │   │   ├── Platform First Error Handling ................ [Auto]
-│   │   ├── Core Performance Boost ....................... [Disabled]
+│   │   ├── Core Performance Boost ....................... [Auto]
 │   │   ├── Global C-state Control ....................... [Enabled]
 │   │   ├── OpCache Control .............................. [Auto]
 │   │   ├── SEV ASID Count ............................... [Auto]
@@ -264,16 +267,16 @@ Advanced
 │   │       │   ├── SmartShift Control ................... [Manual]
 │   │       │   ├── SmartShift Enable .................... [Enable]
 │   │       │   ├── APU Only sPPT Limit .................. 0
-│   │       │   ├── Sustained Power Limit ................ 10000
-│   │       │   ├── Fast PPT Limit ....................... 15000
-│   │       │   └── Slow PPT Limit ....................... 12000
+│   │       │   ├── Sustained Power Limit ................ 12000
+│   │       │   ├── Fast PPT Limit ....................... 18000
+│   │       │   └── Slow PPT Limit ....................... 15000
 │   │       ├── Sysstem Configuration ....................[Auto]
 │   │       └── CPPC
 │   │           ├── CPPC CTRL ............................ [Enabled]
 │   │           ├── Perf Limit Max Range ................. [FF]
 │   │           ├── Perf Limit Min Range ................. [FF]
 │   │           ├── EPP Max Range ........................ [FF]
-│   │           ├── EPP Min Range ........................ [FF]
+│   │           ├── EPP Min Range ........................ [80]
 │   │           └── CPPC Preferred Cores ................. [Enabled]
 │   │
 │   ├── FCH Common Options
@@ -282,7 +285,7 @@ Advanced
 │   │   │   ├── SATA Auto Shutdown ....................... [Disabled]
 │   │   │   ├── SATA Mode ................................ [AHCI]
 │   │   │   ├── SATA RAS Support ......................... [Auto]
-│   │   │   ├── SATA Disabled AHCI Prefetch Function ..... [Auto]
+│   │   │   ├── SATA Disabled AHCI Prefetch Function ..... [Enabled]
 │   │   │   ├── Aggressive SATA Device Sleep Port0 ....... [Auto]
 │   │   │   ├── Aggressive SATA Device Sleep Port1 ....... [Auto]
 │   │   │   ├── SATA0 Port Enable
