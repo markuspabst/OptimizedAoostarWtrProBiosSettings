@@ -22,14 +22,14 @@ Advanced
 │   ├── CPU Fan .......................................... [Enabled]
 │   │   ├── Fan Off (0x68) ............................... 40
 │   │   ├── Fan Start (0x69) ............................. 50
-│   │   ├── Full Speed (0x6A) ............................ 80
+│   │   ├── Full Speed (0x6A) ............................ 75
 │   │   ├── Start PWM (0x6B) ............................. 15
 │   │   ├── Automatic Mode Control (0x6C) ................ 2
 │   │   └── Delta Temperature (0x6D) ..................... 5
 │   ├── System Fan ....................................... [Enabled]
 │   │   ├── Fan Off (0x70) ............................... 35
 │   │   ├── Fan Start (0x71) ............................. 45
-│   │   ├── Full Speed (0x72) ............................ 80
+│   │   ├── Full Speed (0x72) ............................ 75
 │   │   ├── Start PWM (0x73) ............................. 15
 │   │   ├── Automatic Mode Control (0x74) ................ 4
 │   │   └── Delta Temperature (0x75) ..................... 5
@@ -285,7 +285,7 @@ Advanced
 │   │   │   ├── SATA Auto Shutdown ....................... [Disabled]
 │   │   │   ├── SATA Mode ................................ [AHCI]
 │   │   │   ├── SATA RAS Support ......................... [Auto]
-│   │   │   ├── SATA Disabled AHCI Prefetch Function ..... [Enabled]
+│   │   │   ├── SATA Disabled AHCI Prefetch Function ..... [Auto]
 │   │   │   ├── Aggressive SATA Device Sleep Port0 ....... [Auto]
 │   │   │   ├── Aggressive SATA Device Sleep Port1 ....... [Auto]
 │   │   │   ├── SATA0 Port Enable
