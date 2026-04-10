@@ -1,0 +1,337 @@
+Advanced
+├── Trusted Computing
+│   └── TPM 2.0 Device Found
+│       ├── Firmware Version: 3.92
+│       ├── Vendor: AMD
+│       ├── Security Device Support ...................... [Disabled]
+│       └── Disable Block Sid ............................ [Disabled]
+│
+├── Power Configuration
+│   ├── ACPI Sleep State ................................. [S3 (Suspend to RAM)]
+│   ├── AC Failure Resume ................................ [Last State]
+│   ├── Resume On LAN .................................... [Enabled]
+│   └── Wake System by RTC ............................... [Fixed Time]
+│       ├── Wake up hour ................................. [5]
+│       ├── Wake up minute ............................... [30]
+│       └── Wake up second ............................... [0]
+│
+├── Hardware Monitor
+│   ├── CPU Fan .......................................... [Enabled]
+│   │   ├── Fan Off (0x68) ............................... 35
+│   │   ├── Fan Start (0x69) ............................. 45
+│   │   ├── Full Speed (0x6A) ............................ 80
+│   │   ├── Start PWM (0x6B) ............................. 15
+│   │   ├── Automatic Mode Control (0x6C) ................ 2
+│   │   └── Delta Temperature (0x6D) ..................... 5
+│   ├── System Fan ....................................... [Enabled]
+│   │   ├── Fan Off (0x70) ............................... 30
+│   │   ├── Fan Start (0x71) ............................. 40
+│   │   ├── Full Speed (0x72) ............................ 80
+│   │   ├── Start PWM (0x73) ............................. 15
+│   │   ├── Automatic Mode Control (0x74) ................ 4
+│   │   └── Delta Temperature (0x75) ..................... 5
+│   └── System Fan2 ...................................... [Enabled]
+│       ├── Fan Off (0x78) ............................... 30
+│       ├── Fan Start (0x79) ............................. 40
+│       ├── Full Speed (0x7A) ............................ 70
+│       ├── Start PWM (0x7B) ............................. 15
+│       ├── Automatic Mode Control (0x7C) ................ 2
+│       └── Delta Temperature (0x7D) ..................... 5
+│
+├── CPU Configuration
+│   ├── CPU Module Version ............................... CezanneCpu 06
+│   ├── PSS Support ...................................... [Enabled]
+│   ├── PPC Adjustment ................................... [PState 2]
+│   ├── NX Mode .......................................... [Enabled]
+│   ├── SVM Mode ......................................... [Enabled]
+│   └── Node 0 Information ............................... ►
+│
+├── PCI Subsystem Settings
+│   ├── PCI Bus Driver Version ........................... A5.01.20
+│   ├── PCI Devices Common Settings
+│   │   ├── PCI Latency Timer ............................ [32 PCI Bus Clocks]
+│   │   ├── PCI-X Latency Timer .......................... [64 PCI Bus Clocks]
+│   │   ├── VGA Palette Snoop ............................ [Disabled]
+│   │   ├── PERR# Generation ............................. [Disabled]
+│   │   ├── SERR# Generation ............................. [Disabled]
+│   │   ├── Above 4G Decoding ............................ [Enabled]
+│   │   ├── Re-Size BAR Support .......................... [Disabled]
+│   │   ├── SR-IOV Support ............................... [Enabled]
+│   │   └── BME DMA Mitigation ........................... [Disabled]
+│   └── PCI Express Settings
+│       ├── PCI Express Device Register Settings
+│       │   ├── Relaxed Ordering ......................... [Enabled]
+│       │   ├── Extended Tag ............................. [Enabled]
+│       │   ├── No Snoop ................................. [Enabled]
+│       │   ├── Maximum Payload .......................... [Auto]
+│       │   └── Maximum Read Request ..................... [Auto]
+│       └── PCI Express Link Register Settings
+│           ├── Relaxed ordering Syn...................... [Enabled]
+│           ├── Extended Tag ............................. [Disabled]
+│           ├── No Snoop ................................. [Enabled]
+│           ├── Maximum Payload .......................... [Auto]
+│           ├── Maximum Read Request ..................... [Auto]
+│           ├── Extended Synch ........................... [Disabled]
+│           ├── Link Training Retry ...................... [5]
+│           ├── Link Training Timeout (us) ............... 1000
+│           └── Unpopulated Links ........................ [Disabled]
+│
+├── USB Configuration
+│   ├── USB Module Version ............................... 28
+│   ├── USB Controllers .................................. 2 XHCIs
+│   ├── USB Devices ...................................... 1 Keyboard, 1 Mouse
+│   ├── Legacy USB Support ............................... [Disabled]
+│   ├── XHCI Hand-off .................................... [Enabled]
+│   ├── USB Mass Storage Driver Support .................. [Enabled]
+│   └── USB Hardware Delays and Time-outs
+│       ├── USB Transfer Time-out ........................ 20 sec
+│       ├── Device Reset Time-out ........................ 20 sec
+│       └── Device Power-up Delay ....................... [Auto]
+│
+├── Network Stack Configuration
+│
+├── NVMe Configuration
+│
+├── On Board PCIE
+│   ├── Onboard PCIE LAN PXE ROM ........................ [Disabled]
+│   └── PCI-E Port ....................................... ►
+│       ├── Pcie Port Control ............................ [Enabled]
+│       ├── Device 1 Fun 1 .............................. [Auto]
+│       │   ├── ASPM Mode (Dev#1/Func#1) ................ [L0s And L1 Entry]
+│       │   └── Hotplug Mode (Dev#1/Func#1) ............. [Disabled]
+│       ├── Device 2 Fun 4 .............................. [Auto]
+│       │   ├── ASPM Mode (Dev#2/Func#4) ................ [L0s And L1 Entry]
+│       │   └── Hotplug Mode (Dev#2/Func#4) ............. [Disabled]
+│       ├── Device 1 Fun 3 .............................. [Auto]
+│       │   ├── ASPM Mode (Dev#1/Func#3) ................ [L0s And L1 Entry]
+│       │   └── Hotplug Mode (Dev#1/Func#3) ............. [Disabled]
+│       ├── Device 2 Fun 1 .............................. [Auto]
+│       │   ├── ASPM Mode (Dev#2/Func#1) ................ [L0s And L1 Entry]
+│       │   └── Hotplug Mode (Dev#2/Func#1) ............. [Disabled]
+│       ├── Device 2 Fun 2 .............................. [Auto]
+│       │   ├── ASPM Mode (Dev#2/Func#2) ................ [L0s And L1 Entry]
+│       │   └── Hotplug Mode (Dev#2/Func#2) ............. [Disabled]
+│       └── Device 2 Fun 3 .............................. [Auto]
+│           ├── ASPM Mode (Dev#2/Func#3) ................ [L0s And L1 Entry]
+│           └── Hotplug Mode (Dev#2/Func#3) ............. [Disabled]
+│
+├── AMD CBS
+│   ├── AMD CBS Revision Number .......................... 0x10
+│   ├── CPU Common Options
+│   │   ├── Performance
+│   │   ├── Prefetcher Settings
+│   │   │   ├── L1 Stream HW Prefetcher ............. [Auto]
+│   │   │   └── L2 Stream HW Prefetcher ............. [Auto]
+│   │   ├── Core Watchdog
+│   │   │   └── Core Watchdog Timer Enable ............... [Auto]
+│   │   ├── RedirectForReturnDis ......................... [Auto]
+│   │   ├── Platform First Error Handling ................ [Auto]
+│   │   ├── Core Performance Boost ....................... [Disabled]
+│   │   ├── Global C-state Control ....................... [Enabled]
+│   │   ├── OpCache Control .............................. [Auto]
+│   │   ├── SEV ASID Count ............................... [Auto]
+│   │   ├── SEV-ES ASID Space Limit Control .............. [Auto]
+│   │   ├── Streaming Stores Control ..................... [Auto]
+│   │   ├── Local APIC Mode .............................. [Auto]
+│   │   ├── ACPI CST C1 Declaration ...................... [Enabled]
+│   │   ├── MCA error thresh enable ...................... [True]
+│   │   ├── MCA error thresh count ....................... [FF5]
+│   │   ├── SMU and PSP Debug Mode ....................... [Auto]
+│   │   ├── PPIN Opt-in .................................. [Auto]
+│   │   ├── Fast Short REP MOVSB ......................... [Enabled]
+│   │   ├── Enhanced REP MOVSB/STOSB ..................... [Enabled]
+│   │   └── IBS hardware workaround ...................... [Auto]
+│   │
+│   ├── DF Common Options
+│   │   ├── Scrubber ..................................... ►
+│   │   │   ├── DRAM scrub time .......................... [Auto]
+│   │   │   ├── Poison scrubber control .................. [Auto]
+│   │   │   ├── Redirect scrubber control ................ [Auto]
+│   │   │   └── Redirect scrubber limit .................. [Auto]
+│   │   ├── Memory Addressing ............................ ►
+│   │   │   ├── Memory interleaving ...................... [Auto]
+│   │   │   ├── Memory interleaving size ................. [Auto]
+│   │   │   └── DRAM map inversion ....................... [Auto]
+│   │   ├── CC6 memory region encryption ................. [Auto]
+│   │   ├── Memory Clear ................................. [Auto]
+│   │   ├── Disable DF to external downstream
+│   │   │   IP SyncFloodPropagation ...................... [Auto]
+│   │   ├── Disable DF sync flood propagation ............ [Auto]
+│   │   ├── Freeze DF module queues on error ............. [Auto]
+│   │   └── DF Cstates ................................... [Enabled]
+│   │
+│   ├── UMC Common Options
+│   │   ├── DDR4 Common Options
+│   │   │   ├── DRAM Timing Configuration
+│   │   │   │   └── Memory Overclock Settings
+│   │   │   │       ├── Accept
+│   │   │   │       └── Overclock ....................... [Auto]
+│   │   │   │           └── Precision Boost Overdrive
+│   │   │   │               ├── Declined ................ [Auto]
+│   │   │   │               ├── Accepted ................ [Auto]
+│   │   │   │               ├── FCLK Frequency .......... [Auto]
+│   │   │   │               ├── SOC OVERCLOCK VID ....... [Auto]
+│   │   │   │               └── UCLK DIV1 Mode .......... [Auto]
+│   │   │   ├── DRAM Controller Configuration
+│   │   │   │   ├── DRAM Power Options .................. ►
+│   │   │   │   │   ├── Power Down Enable ............... [Enabled]
+│   │   │   │   │   ├── Disable Burst/Postponed Refresh . [Auto]
+│   │   │   │   │   └── DRAM Maximum Activate Count ..... [Auto]
+│   │   │   │   ├── Cmd2T ................................ [Auto]
+│   │   │   │   ├── Gear Down Mode ....................... [Auto]
+│   │   │   │   └── LPDDR4 Refresh Mode .................. [Auto]
+│   │   │   ├── CAD Bus Configuration
+│   │   │   │   ├── CAD Bus Timing User Controls ......... [Auto]
+│   │   │   │   └── CAD Bus Drive Strength User Controls . [Auto]
+│   │   │   ├── Data Bus Configuration
+│   │   │   │   └── Data Bus Configuration User Controls . [Auto]
+│   │   │   ├── Common RAS
+│   │   │   │   ├── Data Poisoning ....................... [Auto]
+│   │   │   │   ├── DRAM Post Package Repair ............. [Disable]
+│   │   │   │   ├── RCD Parity ........................... [Disabled]
+│   │   │   │   ├── DRAM Address Command Parity Retry .... [Disabled]
+│   │   │   │   ├── Max Parity Error Replay .............. 8
+│   │   │   │   ├── Write CRC Enable ..................... [Disabled]
+│   │   │   │   ├── DRAM Write CRC Enable and Retry Limit  [Disabled]
+│   │   │   │   ├── Max Write CRC Error Replay ........... 8
+│   │   │   │   ├── Disable Memory Error Injection ....... [True]
+│   │   │   │   └── ECC Configuration .................... ►
+│   │   │   │       ├── DRAM ECC Symbol Size ............. [Auto]
+│   │   │   │       ├── DRAM ECC Enable .................. [Auto]
+│   │   │   │       └── DRAM UECC Retry .................. [Disabled]
+│   │   │   └── Security
+│   │   │       ├── TSME ................................. [Auto]
+│   │   │       └── Data Scramble ........................ [Auto]
+│   │   ├── DRAM Memory Mapping
+│   │   │   ├── Chipselect Interleaving .................. [Auto]
+│   │   │   ├── BankGroupSwap ............................ [Auto]
+│   │   │   ├── Address Hash Bank ........................ [Auto]
+│   │   │   ├── Address Hash CS .......................... [Auto]
+│   │   │   ├── Address Hash Rm .......................... [Auto]
+│   │   │   └── SPD Read Optimization .................... [Enabled]
+│   │   ├── Phy Configuration
+│   │   │   └── PMU Training
+│   │   │       ├── DFE Read Training .................... [Auto]
+│   │   │       └── FFE Write Training ................... [Auto]
+│   │   ├── NVDIMM
+│   │   └── Memory MBIST
+│   │       ├── MBIST Enable ............................. [Disabled]
+│   │       ├── MBIST Test Mode .......................... [Data Eye Mode]
+│   │       ├── MBIST Aggressors ......................... [Auto]
+│   │       ├── MBIST Per Bit Slave Die Reporting ........ [Auto]
+│   │       └── Data Eye
+│   │           ├── Pattern Select ....................... [PRBS]
+│   │           ├── Pattern Length ........................ 6
+│   │           ├── Aggressor Channel .................... [1 Aggressor Channel]
+│   │           ├── Aggressor Static Lane Control ........ [Disabled]
+│   │           ├── Aggressor Static Lane Select Upper 32  0
+│   │           ├── Aggressor Static Lane Select Lower 32  0
+│   │           ├── Aggressor Static Lane Select ECC ..... 0
+│   │           ├── Aggressor Static Lane Value .......... 0
+│   │           ├── Target Static Lane Control ........... [Disabled]
+│   │           ├── Target Static Lane Select Upper 32 ... 0
+│   │           ├── Target Static Lane Select Lower 32 ... 0
+│   │           ├── Target Static Lane Select ECC ........ 0
+│   │           ├── Target Static Lane Value ............. 0
+│   │           ├── Data Eye Type ........................ [Worst Case Margin Only]
+│   │           ├── Worst Case Margin Granularity ........ [Per Chip Select]
+│   │           ├── Read Voltage Sweep Step Size ......... 4
+│   │           ├── Read Timing Sweep Step Size .......... 1
+│   │           ├── Write Voltage Sweep Step Size ........ 2
+│   │           └── Write Timing Sweep Step Size ......... 1
+│   │
+│   ├── NBIO Common Options
+│   │   ├── IOMMU ....................................... [Enabled]
+│   │   ├── PCIe ARI Support ............................ [Auto]
+│   │   ├── PCIe ARI Enumeration ........................ [Auto]
+│   │   ├── PSPP Policy ................................. [Balanced]
+│   │   ├── GFX Configuration
+│   │   │   ├── iGPU Configuration ...................... [Auto]
+│   │   │   └── GPU Host Translation Cache .............. [Auto]
+│   │   ├── Audio Configuration
+│   │   │   ├── NB Azalia ............................... [Disabled]
+│   │   │   ├── Audio IOs ............................... [Azalia]
+│   │   │   └── PDM Mic Selection ....................... [Auto]
+│   │   ├── XFR Enhancement .............................. (todo)
+│   │   └── SMU Common Options
+│   │       ├── Fan Control
+│   │       │   └── Fan Control .......................... [Auto]
+│   │       ├── System Temperature Tracking
+│   │       │   └── STT Control .......................... [Auto]
+│   │       ├── STAPM Control
+│   │       │   └── STAPM Control ........................ [Auto]
+│   │       ├── SmartShift Control
+│   │       │   ├── SmartShift Control ................... [Manual]
+│   │       │   ├── SmartShift Enable .................... [Enable]
+│   │       │   ├── APU Only sPPT Limit .................. 0
+│   │       │   ├── Sustained Power Limit ................ 10000
+│   │       │   ├── Fast PPT Limit ....................... 15000
+│   │       │   └── Slow PPT Limit ....................... 12000
+│   │       ├── Sysstem Configuration ....................[Auto]
+│   │       └── CPPC
+│   │           ├── CPPC CTRL ............................ [Enabled]
+│   │           ├── Perf Limit Max Range ................. [FF]
+│   │           ├── Perf Limit Min Range ................. [FF]
+│   │           ├── EPP Max Range ........................ [FF]
+│   │           ├── EPP Min Range ........................ [FF]
+│   │           └── CPPC Preferred Cores ................. [Enabled]
+│   │
+│   ├── FCH Common Options
+│   │   ├── SATA Configuration Options
+│   │   │   ├── SATA Controller .......................... [Enabled]
+│   │   │   ├── SATA Auto Shutdown ....................... [Disabled]
+│   │   │   ├── SATA Mode ................................ [AHCI]
+│   │   │   ├── SATA RAS Support ......................... [Auto]
+│   │   │   ├── SATA Disabled AHCI Prefetch Function ..... [Auto]
+│   │   │   ├── Aggressive SATA Device Sleep Port0 ....... [Auto]
+│   │   │   ├── Aggressive SATA Device Sleep Port1 ....... [Auto]
+│   │   │   ├── SATA0 Port Enable
+│   │   │   │   ├── SATA0 Port0 ......................... [Auto]
+│   │   │   │   └── SATA0 Port1 ......................... [Auto]
+│   │   │   └── SATA1 Port Enable
+│   │   │       ├── SATA1 Port0 ......................... [Auto]
+│   │   │       └── SATA1 Port1 ......................... [Auto]
+│   │   ├── USB Configuration Options
+│   │   │   ├── XHCI0 controller enable .................. [Auto]
+│   │   │   ├── XHCI1 controller enable .................. [Auto]
+│   │   │   ├── USB Port0 Disable ........................ [Auto]
+│   │   │   ├── XHCI0 2.0 port enable .................... [Auto]
+│   │   │       ├── XHCIO 2.0 Port 1...................... [Auto]
+│   │   │       ├── XHCIO 2.0 Port 2...................... [Auto]
+│   │   │       └── XHCIO 2.0 Port 3...................... [Auto]
+│   │   │   ├── XHCI1 2.0 port enable .................... [Auto]
+│   │   │       ├── XHCI1 2.0 Port 1...................... [Auto]
+│   │   │       ├── XHCI1 2.0 Port 2...................... [Auto]
+│   │   │       └── XHCI1 2.0 Port 3...................... [Auto]
+│   │   │   ├── XHCI0 3.1 port enable .................... [Auto]
+│   │   │       └── XHCIO 3.1 Port 1...................... [Auto]
+│   │   │   ├── XHCI1 3.1 port enable .................... [Auto]
+│   │   │       └── XHCI1 3.1 Port 1...................... [Auto]
+│   │   ├── Ac Power Loss Options
+│   │   │   └── AC Loss Control .......................... [Reserved]
+│   │   ├── I2C Configuration Options
+│   │   │   ├── I2C 0 Enable ............................. [Auto]
+│   │   │   ├── I2C 1 Enable ............................. [Auto]
+│   │   │   ├── I2C 2 Enable ............................. [Auto]
+│   │   │   └── I2C 3 Enable ............................. [Auto]
+│   │   ├── Uart Configuration Options
+│   │   │   ├── Uart 0 Enable ............................ [Disabled]
+│   │   │   └── Uart 0 Legacy Options .................... [0x3F8]
+│   │   ├── ESPI Configuration Options
+│   │   │   └── ESPI Enable .............................. [Auto]
+│   │   ├── XGBE Configuration Options
+│   │   │   ├── XGBE0 Enable ............................. [Disabled]
+│   │   │   └── XGBE1 Enable ............................. [Disabled]
+│   │   ├── LPC Options
+│   │   │   └── LPC Clock Run Control .................... [Auto]
+│   │   └── HFP Options
+│   │       └── HFP Enable ............................... [Auto]
+│   │
+│   └── Soc Miscellaneous Control
+│       ├── PSP RPMC Switch .............................. [Auto]
+│       ├── ABL Console Out Control ...................... [Auto]
+│       └── ABL PMU Message Control ...................... [Auto]
+│
+├── Intel(R) Ethernet Controller I226-V
+├── Intel(R) Ethernet Controller I226-V
+└── Driver Health
